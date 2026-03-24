@@ -1,0 +1,89 @@
+========== SLURM Job Info ==========
+Job ID: 31441
+Node: gnho031
+Start time: Wed Mar 11 09:46:09 PM CST 2026
+====================================
+Starting Motus evaluation on RoboTwin at Wed Mar 11 09:46:11 PM CST 2026
+Loading configuration from: /storage/yukaichengLab/mazijian/RoboTwin/policy/Motus/paths_config.yml
+Log directory: /storage/yukaichengLab/mazijian/RoboTwin/policy/Motus/logs_20260311_214612
+Auto-detected 8 GPUs: 0 1 2 3 4 5 6 7
+
+[33m=== Evaluation Configuration ===[0m
+RoboTwin Root: /storage/yukaichengLab/mazijian/RoboTwin
+Policy Dir: /storage/yukaichengLab/mazijian/RoboTwin/policy/Motus
+Checkpoint: /storage/yukaichengLab/mazijian/Motus/pretrained_models/Motus_robotwin2
+WAN Path: /storage/yukaichengLab/mazijian/Motus/pretrained_models/Wan2.2-TI2V-5B
+VLM Path: /storage/yukaichengLab/mazijian/Motus/pretrained_models/Qwen3-VL-2B-Instruct
+Policy: Motus
+Task Config: demo_randomized
+Tasks: 50
+GPUs: 0 1 2 3 4 5 6 7
+Seed: 42
+Log Dir: /storage/yukaichengLab/mazijian/RoboTwin/policy/Motus/logs_20260311_214612
+================================
+
+[32mLaunching evaluation tasks...[0m
+[36m→ Task: adjust_bottle | GPU: 0[0m
+[36m→ Task: beat_block_hammer | GPU: 1[0m
+[36m→ Task: blocks_ranking_rgb | GPU: 2[0m
+[36m→ Task: blocks_ranking_size | GPU: 3[0m
+[36m→ Task: click_alarmclock | GPU: 4[0m
+[36m→ Task: click_bell | GPU: 5[0m
+[36m→ Task: dump_bin_bigbin | GPU: 6[0m
+[36m→ Task: grab_roller | GPU: 7[0m
+[36m→ Task: handover_block | GPU: 5[0m
+[36m→ Task: handover_mic | GPU: 4[0m
+[36m→ Task: hanging_mug | GPU: 7[0m
+[36m→ Task: lift_pot | GPU: 1[0m
+[36m→ Task: move_can_pot | GPU: 0[0m
+[36m→ Task: move_pillbottle_pad | GPU: 6[0m
+[36m→ Task: move_playingcard_away | GPU: 1[0m
+[36m→ Task: move_stapler_pad | GPU: 2[0m
+[36m→ Task: open_laptop | GPU: 1[0m
+[36m→ Task: open_microwave | GPU: 6[0m
+[36m→ Task: pick_diverse_bottles | GPU: 5[0m
+[36m→ Task: pick_dual_bottles | GPU: 0[0m
+[36m→ Task: place_a2b_left | GPU: 4[0m
+[36m→ Task: place_a2b_right | GPU: 2[0m
+[36m→ Task: place_bread_basket | GPU: 1[0m
+[36m→ Task: place_bread_skillet | GPU: 0[0m
+[36m→ Task: place_burger_fries | GPU: 5[0m
+[36m→ Task: place_can_basket | GPU: 4[0m
+[36m→ Task: place_cans_plasticbox | GPU: 3[0m
+[36m→ Task: place_container_plate | GPU: 2[0m
+[36m→ Task: place_dual_shoes | GPU: 1[0m
+[36m→ Task: place_empty_cup | GPU: 5[0m
+[36m→ Task: place_fan | GPU: 0[0m
+[36m→ Task: place_mouse_pad | GPU: 7[0m
+[36m→ Task: place_object_basket | GPU: 2[0m
+[36m→ Task: place_object_scale | GPU: 6[0m
+[36m→ Task: place_object_stand | GPU: 5[0m
+[36m→ Task: place_phone_stand | GPU: 3[0m
+[36m→ Task: place_shoe | GPU: 0[0m
+[36m→ Task: press_stapler | GPU: 6[0m
+[36m→ Task: put_bottles_dustbin | GPU: 1[0m
+[36m→ Task: put_object_cabinet | GPU: 5[0m
+[36m→ Task: rotate_qrcode | GPU: 6[0m
+[36m→ Task: scan_object | GPU: 7[0m
+[36m→ Task: shake_bottle | GPU: 0[0m
+[36m→ Task: shake_bottle_horizontally | GPU: 3[0m
+[36m→ Task: stack_blocks_three | GPU: 4[0m
+[36m→ Task: stack_blocks_two | GPU: 2[0m
+[36m→ Task: stack_bowls_three | GPU: 0[0m
+[36m→ Task: stack_bowls_two | GPU: 3[0m
+[36m→ Task: stamp_seal | GPU: 6[0m
+[36m→ Task: turn_switch | GPU: 2[0m
+
+[33mWaiting for completion...[0m
+[=                                                 ] 2% (1/50)[==                                                ] 4% (2/50)[===                                               ] 6% (3/50)[====                                              ] 8% (4/50)[=====                                             ] 10% (5/50)[======                                            ] 12% (6/50)[=======                                           ] 14% (7/50)[========                                          ] 16% (8/50)[=========                                         ] 18% (9/50)[==========                                        ] 20% (10/50)[===========                                       ] 22% (11/50)[============                                      ] 24% (12/50)[=============                                     ] 26% (13/50)[==============                                    ] 28% (14/50)[===============                                   ] 30% (15/50)[================                                  ] 32% (16/50)[=================                                 ] 34% (17/50)[==================                                ] 36% (18/50)[===================                               ] 38% (19/50)[====================                              ] 40% (20/50)[=====================                             ] 42% (21/50)[======================                            ] 44% (22/50)[=======================                           ] 46% (23/50)[========================                          ] 48% (24/50)[=========================                         ] 50% (25/50)[==========================                        ] 52% (26/50)[===========================                       ] 54% (27/50)[============================                      ] 56% (28/50)[=============================                     ] 58% (29/50)[==============================                    ] 60% (30/50)[===============================                   ] 62% (31/50)[================================                  ] 64% (32/50)[=================================                 ] 66% (33/50)[==================================                ] 68% (34/50)[===================================               ] 70% (35/50)[====================================              ] 72% (36/50)[=====================================             ] 74% (37/50)[======================================            ] 76% (38/50)[=======================================           ] 78% (39/50)[========================================          ] 80% (40/50)[=========================================         ] 82% (41/50)[==========================================        ] 84% (42/50)[===========================================       ] 86% (43/50)[============================================      ] 88% (44/50)[=============================================     ] 90% (45/50)[==============================================    ] 92% (46/50)[===============================================   ] 94% (47/50)[================================================  ] 96% (48/50)[================================================= ] 98% (49/50)[==================================================] 100% (50/50)
+[32m✓ All tasks completed![0m
+
+[36m=== Summary ===[0m
+✅ Successful: 50
+❌ Failed: 0
+Success Rate: 100.0%
+Summary: /storage/yukaichengLab/mazijian/RoboTwin/policy/Motus/logs_20260311_214612/evaluation_summary.txt
+[32m🎉 All tasks passed![0m
+========== Job Finished ==========
+End time: Thu Mar 12 06:07:56 AM CST 2026
+==================================

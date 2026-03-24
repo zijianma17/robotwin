@@ -1,4 +1,4 @@
-models/
+# models/
 data/*
 !data/process_stuck.py
 __pycache__/
@@ -28,3 +28,6 @@ envs/curobo/*
 
 /*.json*
 /*.txt
+
+# logs in Motus
+policy/Motus/logs*
